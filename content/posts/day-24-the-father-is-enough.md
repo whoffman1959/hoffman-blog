@@ -13,7 +13,7 @@ One person gives freely, yet gains more; another withholds what is right, only t
 
 **Luke 12:13–15 (CSB)**
 
-inheritance with me." [14] "Friend," he said to him, "who appointed me a judge or arbitrator over you?" [15] He then told them, "Watch out and be on guard against all greed, because one's life is not in the abundance of his possessions."
+Someone from the crowd said to him, "Teacher, tell my brother to divide the inheritance with me." [14] "Friend," he said to him, "who appointed me a judge or arbitrator over you?" [15] He then told them, "Watch out and be on guard against all greed, because one's life is not in the abundance of his possessions."
 
 **Inheritance**
 
