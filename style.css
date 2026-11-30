@@ -92,3 +92,54 @@ footer {
     font-size: 1.75rem;
   }
 }
+
+.promotion {
+  background-color: #f7f4eb;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 1rem 1.25rem;
+}
+
+.promotion-links {
+  flex: 1 1 0;
+}
+
+.promotion-links a {
+  color: #1a4d8f;
+  text-decoration: none;
+}
+
+.promotion-links a:hover {
+  text-decoration: underline;
+}
+
+.promotion-img {
+  flex: 0 0 auto;
+}
+
+.promotion-img img {
+  display: block;
+  width: 260px;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Phone / narrow screen layout */
+@media (max-width: 640px) {
+  .promotion {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .promotion-img {
+    width: 100%;
+  }
+
+  .promotion-img img {
+    width: 100%;
+    max-width: 320px;
+  }
+}
