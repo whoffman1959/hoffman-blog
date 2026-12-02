@@ -24,11 +24,13 @@ Yet there is a struggle within us. As Paul explained, we often find ourselves do
 To be heavenly minded is not to escape the world, but to view life through the lens of the Cross. When we fall short, we turn again to Jesus, who offers forgiveness freely. His grace reminds us that we did nothing to earn salvation — and that truth softens our hearts toward others. We forgive because we have been forgiven. We show grace because we have received grace first.
 
 Paul tells us to “set our minds on things above.” That means filling our thoughts with what is true, pure, lovely, and honoring to God. But our world constantly pulls us in the opposite direction — through media that numbs us, messages that feed pride and greed, and distractions that crowd out time with the Lord.
+
 To live with a heavenly focus is to intentionally choose the better portion:
-• Learn from Scripture
-• Pray continually
-• Worship with believers
-• Seek God’s wisdom in every moment
+
+- Learn from Scripture
+- Pray continually
+- Worship with believers
+- Seek God’s wisdom in every moment
 
 When Christ is our focus, His peace becomes our reality.
 
