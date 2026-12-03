@@ -25,13 +25,12 @@ God does keep account of all things… but for those who belong to Christ, the r
 
 The Holy Spirit strengthens what we cannot:
 
-- patience when irritation rises
-- kindness when we feel wounded
-- mercy when anger feels justified
-- a love that endures even when painful
+- Patience when irritation rises
+- Kindness when we feel wounded
+- Mercy when anger feels justified
+- A love that endures even when painful
 
-This is not weakness—it is God’s power working through us.
-Because He first loved us, we can love others with a love that reflects Him.
+This is not weakness—it is God’s power working through us. Because He first loved us, we can love others with a love that reflects Him.
 
 **Reflection Questions**
 
