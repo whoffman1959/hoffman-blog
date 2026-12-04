@@ -9,7 +9,7 @@ date: 2026-12-4
 
 Hebrews 11:6 (CSB)
 
-But let him ask in faith without doubting. For the doubter is like the surging sea, driven and tossed by the wind. [7] That person should not expect to receive anything from the Lord, [8] being double-minded and unstable in all his ways.
+Now without faith it is impossible to please God, since the one who draws near to him must believe that he exists and that he rewards those who seek him.
 
 **James 1:6–8 (CSB)**
 
