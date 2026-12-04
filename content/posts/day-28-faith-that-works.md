@@ -7,7 +7,7 @@ date: 2026-12-4
 
 **Scripture**
 
-Hebrews 11:6 (CSB)
+**Hebrews 11:6 (CSB)**
 
 Now without faith it is impossible to please God, since the one who draws near to him must believe that he exists and that he rewards those who seek him.
 
