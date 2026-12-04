@@ -22,7 +22,7 @@ What if I slip? What if something is lurking beneath the water? What if staying 
 
 Faith is often destroyed by the “what ifs.”
 
-We have seen God do wonderful things in our lives. We read about Israel being rescued from Egypt, fed in the wilderness, and brought into the promised land. We study the faith of those who trusted God before us. Yet when life becomes turbulent, doubt begins to whisper:
+We have seen God do wonderful things in our lives and those before us. We read about Israel being rescued from Egypt, fed in the wilderness, and brought into the promised land. We study the faith of those who trusted God before us. Yet when life becomes turbulent, doubt begins to whisper:
 
 Does God care about me? Are my sins too great? Can He still be in control?
 Like Peter walking on the water, we start strong — but when we focus on the waves instead of Jesus, we begin to sink (Matthew 14:22–33).
