@@ -1,6 +1,6 @@
 ---
 title: 'DAY 29 – HELPING WIDOWS AND ORPHANS'
-date: 2026-12-8
+date: 2026-12-5
 ---
 
 **DAY 29 – HELPING WIDOWS AND ORPHANS**
