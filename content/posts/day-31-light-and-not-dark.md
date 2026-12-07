@@ -37,6 +37,6 @@ Our struggle often comes when we try to shine by our own strength. When we are w
 
 Heavenly Father,
 
-Fill me with Your light and guide my heart to reflect Your goodness. Teach me to care for all You have placed in my life. When I am tired or discouraged, lead me into quiet moments with You — just as Jesus did. Strengthen me by Your Spirit so that Your love can shine boldly through me.
+Fill me with Your light and guide my heart to reflect Your goodness. Teach me to care for all You have placed in my life. When I am tired or discouraged, lead me into quiet moments with You — just as Your Son Jesus did. Strengthen me by Your Spirit so that Your love can shine boldly through me. In Jesus’ name.
 
 Amen.
