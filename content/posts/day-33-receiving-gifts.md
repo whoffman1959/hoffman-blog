@@ -21,15 +21,15 @@ Many of us struggle in life trying to do it on our own. Some think it’s weak t
 
 There comes a point in life when we finally admit we need His help. Maybe that’s how we first came to Him — broken, needy, calling for mercy — and the Father graciously provided.
 
-But as life goes on, we often forget that grace. We drift into self-reliance. We stop praying, convinced again that we can do it alone.
-Then life happens… and we remember just how much we need Him.
-Sometimes doubt creeps in:
+But as life goes on, we often forget that grace. We drift into self-reliance. We stop praying, convinced again that we can do it alone. Then life happens… and we remember just how much we need Him. Sometimes doubt creeps in:
+
 Will the Father answer? Does He hear me? Can I expect anything good?
 
 Even the most flawed earthly parent tries to bless and protect their children. How much more will our perfect Father — who gave His own Son — give good gifts to those who ask Him? He loves us more than we can understand, and He delights in caring for His children.
-Yet James reminds us: God is not a cosmic vending machine. We don’t insert a quick prayer and get whatever we want. When we ask with selfish motives, God often withholds — not to punish us, but to teach us. He wants our hearts, not our demands.
 
-The Father loves us. He cares for us. He lavishes gifts on His children — especially the greatest gift: His Holy Spirit living in us. Often, all we need to do is simply ask in faith… knowing the Father is more compassionate than the best parent on earth.
+Yet James reminds us: God is not a cosmic vending machine. We don’t insert a quick prayer and get whatever we want. When we ask with selfish motives, God often withholds. He wants our hearts, not our demands.
+
+The Father loves us. He cares for us. He lavishes gifts on His children — especially the greatest gift of His Son and His Spirit living in us. Often, all we need to do is simply ask in faith… knowing the Father is more compassionate than the best parent on earth.
 
 **Reflection Questions**
 
