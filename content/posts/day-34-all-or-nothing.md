@@ -23,7 +23,7 @@ We may not want to admit it, but we all have moments in our past where we chased
 
 When we enter the family of God, life is no longer about “my plans” or “my timing.” We are called to seek the Father’s will above our own. And Jesus gives a promise: if we seek first the Kingdom of God, all the other things we truly need will be added in His perfect time.
 
-There is a precious gift that comes from not being lukewarm — from choosing the Father fully rather than trying to juggle both God and the world. That gift is the presence of Jesus. He promises that He is with us always. We are never walking alone. We have a loving Lord, a loyal companion, who gave His life for us and continues to guide and comfort us every day.
+There is a precious gift that comes from not being lukewarm — from choosing the Father fully rather than trying to juggle both God and the world. That gift is the presence of Jesus in our lives. He promises that He is with us always. We are never walking alone. We have a loving Lord, a loyal companion, who gave His life for us and continues to guide and comfort us every day.
 
 Thank You, Jesus, for being forever faithful.
 
