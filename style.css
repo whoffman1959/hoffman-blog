@@ -93,6 +93,10 @@ footer {
   }
 }
 
+.sub-header {
+  color: #1a4d8f;
+}
+
 .promotion {
   background-color: #f7f4eb;
   display: flex;
@@ -105,6 +109,10 @@ footer {
 
 .promotion-links {
   flex: 1 1 0;
+}
+
+.promotion-days {
+  color: #1a4d8f;
 }
 
 .promotion-links a {
