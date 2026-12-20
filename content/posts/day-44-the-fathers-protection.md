@@ -9,28 +9,19 @@ date: 2026-12-20
 
 **Psalm 7:15–16 (CSB)**
 
-He dug a pit and hollowed it out but fell into the hole he had made.
-[16] His trouble comes back on his own head; his own violence comes down on top of his head.
+He dug a pit and hollowed it out but fell into the hole he had made. [16] His trouble comes back on his own head; his own violence comes down on top of his head.
 
 **Psalm 94:12–14 (CSB)**
 
-LORD, how happy is anyone you discipline and teach from your law
-[13] to give him relief from troubled times until a pit is dug for the wicked.
-[14] The LORD will not leave his people or abandon his heritage.
+LORD, how happy is anyone you discipline and teach from your law [13] to give him relief from troubled times until a pit is dug for the wicked. [14] The LORD will not leave his people or abandon his heritage.
 
 **Sowing Returns**
 
-For additional reading, Psalm 73 gives voice to a question many believers still ask: Why do the wicked seem to prosper?
+For additional reading, Psalm 73 gives voice to a question many believers still ask: Why do the wicked seem to prosper? The Psalmist confesses that he struggled watching people ignore God, mock Him, and still flourish — at least for a time. But then he saw the truth:
 
-The Psalmist confesses that he struggled watching people ignore God, mock Him, and still flourish — at least for a time. But then he saw the truth:
+“Indeed, You put them in slippery places; You make them fall into ruin. How suddenly they become a desolation!”
 
-“Indeed, You put them in slippery places;
-You make them fall into ruin…
-How suddenly they become a desolation!”
-
-Psalm 73 helps frame today’s passages: what we sow eventually returns, and the Father is never unaware of injustice.
-
-When I look back over my life, I can remember moments when I was wounded by others — and moments when I wounded others. This is part of being human. But those who turn to the Father find forgiveness, healing, and a new path forward. He teaches us another way — not retaliation, but grace.
+Psalm 73 helps frame today’s passages: what we sow eventually returns, and the Father is never unaware of injustice. When I look back over my life, I can remember moments when I was wounded by others — and moments when I wounded others. This is part of being human. But those who turn to the Father find forgiveness, healing, and a new path forward. He teaches us another way — not retaliation, but grace.
 
 It’s easy to lose heart when we see those who act wickedly prosper for a season. We may ask, Where is justice? Why is nothing being done? But when those thoughts take over, we begin trying to take the place of the Father — a burden we were never meant to carry.
 
@@ -40,12 +31,7 @@ Psalm 94 reassures us that the Father also protects His children. He disciplines
 
 “The LORD will not leave His people or abandon His heritage.” Even when justice isn’t visible in this life, it will be made clear in the next. Jesus illustrated this in Luke 16 — the rich man lived in comfort while Lazarus suffered, but in eternity, God made all things right.
 
-Our calling is simple:
-
-Do good.
-Trust the Father.
-Leave justice in His hands.
-And rest in His protection, now and forever.
+Our calling is simple. Do good.Trust the Father.Leave justice in His hands and rest in His protection, now and forever.
 
 **Reflection Questions**
 
