@@ -31,7 +31,7 @@ Psalm 94 reassures us that the Father also protects His children. He disciplines
 
 “The LORD will not leave His people or abandon His heritage.” Even when justice isn’t visible in this life, it will be made clear in the next. Jesus illustrated this in Luke 16 — the rich man lived in comfort while Lazarus suffered, but in eternity, God made all things right.
 
-Our calling is simple. Do good.Trust the Father.Leave justice in His hands and rest in His protection, now and forever.
+Our calling is simple. Do good.Trust the Father. Leave justice in His hands and rest in His protection, now and forever.
 
 **Reflection Questions**
 
