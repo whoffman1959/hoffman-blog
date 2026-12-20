@@ -23,6 +23,7 @@ LORD, how happy is anyone you discipline and teach from your law
 For additional reading, Psalm 73 gives voice to a question many believers still ask: Why do the wicked seem to prosper?
 
 The Psalmist confesses that he struggled watching people ignore God, mock Him, and still flourish — at least for a time. But then he saw the truth:
+
 “Indeed, You put them in slippery places;
 You make them fall into ruin…
 How suddenly they become a desolation!”
@@ -40,6 +41,7 @@ Psalm 94 reassures us that the Father also protects His children. He disciplines
 “The LORD will not leave His people or abandon His heritage.” Even when justice isn’t visible in this life, it will be made clear in the next. Jesus illustrated this in Luke 16 — the rich man lived in comfort while Lazarus suffered, but in eternity, God made all things right.
 
 Our calling is simple:
+
 Do good.
 Trust the Father.
 Leave justice in His hands.
