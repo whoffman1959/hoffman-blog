@@ -7,7 +7,7 @@ date: 2026-12-23
 
 **Scripture**
 
-**Numbers 6:22-26 CSB**
+**Numbers 6:22-26 (CSB)**
 
 The LORD spoke to Moses: [23] "Tell Aaron and his sons, 'This is how you are to bless the Israelites. You should say to them, [24] "May the LORD bless you and protect you; [25] may the LORD make his face shine on you and be gracious to you; [26] may the LORD look with favor on you and give you peace."'
 
