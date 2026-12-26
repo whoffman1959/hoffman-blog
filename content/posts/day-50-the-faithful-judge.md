@@ -47,7 +47,7 @@ Only the Father sees the whole picture. Only He knows the heart, motives, and wo
 
 2. Is there someone I need to pray for sincerely—asking God to bless, heal, and redeem them?
 
-3. What part have I played in past conflicts, and what is the Lord teaching me through that?
+3. What part have I played in past conflicts, and what is the Lord teaching me through those?
 
 **Prayer**
 
