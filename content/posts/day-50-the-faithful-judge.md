@@ -28,9 +28,10 @@ Jesus’ words are as direct as they are sobering: “Do not judge, so that you 
 James adds another layer, warning that when we judge, we’re trying to take the place of our Father. We can’t see motives. We don’t know a person’s full story. We don’t know what wounds shaped their actions. And most of all—it isn’t our job.
 
 In Matthew chapter 5, Jesus teaches us how to respond to those who hurt us:
-• If someone strikes us, offer the other cheek.
-• Do good to those who harm us.
-• Love our enemies.
+
+- If someone strikes us, offer the other cheek.
+- Do good to those who harm us.
+- Love our enemies.
 
 Hidden in these teachings is one of the most powerful tools I’ve ever found for overcoming resentment—praying for the person who hurt you. Not praying for their downfall, or for “justice,” but praying for their good. Praying for healing in their life. Praying for their salvation. Praying that God would bless them, soften them, and—if possible—restore fellowship.
 
