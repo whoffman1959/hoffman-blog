@@ -17,34 +17,19 @@ The one who conquers I will make a pillar in the temple of my God, and he will n
 
 **Alive with Jesus**
 
-For those who are in Jesus—those who have been forgiven and made new through the faith that saves—death no longer has its sting. Scripture declares that death has been swallowed up in victory. Completely overcome by the power of Christ.
+For those who are in Jesus—forgiven and made new through saving faith—death no longer has its sting. Scripture declares that death has been swallowed up in victory, completely overcome by the power of Christ.
 
-Two years ago, I watched my mother finish her battle with cancer. I still miss her every day, and that ache will never fully leave. But at her funeral, the tears did not come—because peace filled their place. I was proud of her faith. I knew she had run her race well. I knew she had stepped into the arms of the Father. And I knew that her new life—eternal, whole, and joy-filled—is something we here cannot yet imagine.
+Two years ago, I watched my mother finish her battle with cancer. I still miss her every day, and that ache will never fully leave. Yet at her funeral, the tears did not come because peace filled their place. I was proud of her faith. I knew she had run her race well, stepped into the arms of the Father, and entered a new life—eternal, whole, and joy-filled—that we here cannot yet imagine.
 
-I now walk through my own health issues—some of the same struggles she faced. Yet even this cannot shake my hope. The same Savior who carried her home will one day carry me, and every believer who rests in Him.
+I now walk through my own health issues, some of the same struggles she faced, and even that cannot shake my hope. The same Savior who carried her home will one day carry me, and every believer who rests in Him.
 
-So why does the Lord leave us here after He saves us?
+So why does the Lord leave us here after He saves us? It isn’t to build a life of comfort or pursue achievements to impress others, nor is it about collecting knowledge for its own sake. We remain because the Father has Kingdom work for us to do.
 
-It isn’t so we can build a life of comfort or pursue achievements to impress others. It isn’t about collecting knowledge for its own sake. We remain because the Father has Kingdom work for us to do.
+My mother lived that calling. She shared Jesus, encouraged others, and pointed people toward eternal life through Christ, and now that mission continues through us. We call Jesus “Lord,” and we show it when we walk in His purpose, loving others and sharing the hope He freely gave us. Until the day He brings us home, we hold onto this truth: death is defeated, eternity is secure, and our loved ones in Christ are more alive today than ever.
 
-My mother lived that calling. She shared Jesus. She encouraged others. She pointed people toward eternal life through Christ. And now, that mission continues through us.
+Have you accepted Jesus as your Lord? Are you relying on His sacrifice on the cross to cover the sins that separate us from the Father? If not, why not come to Him today? The same Savior who swallowed up death in victory offers forgiveness, peace, and eternal life to all who believe. You don’t have to earn it or clean yourself up first. Simply come—honestly, humbly, and with a willing heart.
 
-We call Jesus “Lord,” and He truly is—when we walk in His purpose, loving others and sharing the hope that He freely gave us.
-
-Until the day He brings us home, we hold onto the truth that:
-
-Death is defeated, eternity is secure, and our loved ones in Christ are more alive today than ever.
-
-Have you accepted Jesus as your Lord? Are you relying on His sacrifice on the cross to cover your sins—those things that separate every one of us from the Father?
-
-If not, why not come to Him today?
-
-The same Savior who swallowed up death in victory offers forgiveness, peace, and eternal life to all who believe. You don’t have to earn it. You don’t have to clean yourself up first. You simply come—honestly, humbly, and with a willing heart.
-
-Find a Bible-believing church and someone who can walk with you as you grow in faith. Open the Scriptures and pray to the Father through Jesus. Ask Him for the forgiveness He freely gives, and for the new life He promises to all who belong to Him.
-
-Today can be the day you make your salvation sure.
-Today can be the day you begin walking with Him—now, and for eternity.
+Find a Bible-believing church and someone who can walk with you as you grow in faith. Open the Scriptures and pray to the Father through Jesus, asking for the forgiveness He freely gives and the new life He promises to all who belong to Him. Today can be the day you make your salvation sure and begin walking with Him—now and for eternity.
 
 **Reflection Questions**
 
