@@ -32,7 +32,8 @@ My mother lived that calling. She shared Jesus. She encouraged others. She point
 We call Jesus “Lord,” and He truly is—when we walk in His purpose, loving others and sharing the hope that He freely gave us.
 
 Until the day He brings us home, we hold onto the truth that:
-death is defeated, eternity is secure, and our loved ones in Christ are more alive today than ever.
+
+Death is defeated, eternity is secure, and our loved ones in Christ are more alive today than ever.
 
 Have you accepted Jesus as your Lord? Are you relying on His sacrifice on the cross to cover your sins—those things that separate every one of us from the Father?
 
