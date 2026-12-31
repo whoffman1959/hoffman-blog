@@ -43,7 +43,7 @@ In its original setting, this speaks of God the Father. Yet every attribute desc
 
 **Prayer**
 
-Heavenly Father,
+Lord Jesus,
 
 Thank You for showing me what true humility looks like. You had every right to claim honor, yet You chose to serve. Teach me to walk in that same spirit. Help me to work as unto You, even when it’s difficult, even when I feel unseen or unappreciated. Shape my heart into one that is grateful, willing, and obedient. When my pride rises up, remind me of Your faithfulness and Your gentleness toward me. Let Your comfort lift me, and let Your love guide every step. Make me more like You today.
 
