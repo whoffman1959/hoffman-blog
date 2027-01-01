@@ -31,8 +31,7 @@ Paul gives us a powerful picture in Ephesians 6:14-18, the armor of God. I often
 
 We fasten on the belt of truth—knowing the gospel, understanding Scripture, being discipled in the Word so we can recognize what is real. We put on the breastplate of righteousness—not our own righteousness, but Christ’s covering and His transforming work in us. We prepare our feet with the gospel of peace—ready to tell others about the joy we have found in Christ, the forgiveness of sins, and the hope of eternity. We lift the shield of faith—that childlike trust in the Father and the Son, faith strong enough to extinguish the enemy’s lies and accusations.
 
-We wear the helmet of salvation—knowing that whatever we face now is temporary compared with the glory to come. We wield the sword of the Spirit, the Word of God—reading it, meditating on it, letting it shape us from the inside out.
-And we commit ourselves to prayer—not as a routine or a habit, but as a living relationship where we talk to our Father, bring Him our needs, and lift up others before Him.
+We wear the helmet of salvation—knowing that whatever we face now is temporary compared with the glory to come. We wield the sword of the Spirit, the Word of God—speaking its truth directly against temptation, fear, and the enemy’s lies, just as Jesus did in the wilderness, trusting the Spirit to cut through the darkness. And we commit ourselves to prayer—not as a routine or a habit, but as a living relationship where we talk to our Father, bring Him our needs, and lift up others before Him.
 
 This is how victory is lived out. Not in our strength, but in His.
 
