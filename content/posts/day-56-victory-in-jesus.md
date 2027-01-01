@@ -47,7 +47,7 @@ And when we stumble—and we will—we bow before the Father, confess our sins, 
 
 **Prayer**
 
-Lord Jesus,
+Father,
 
 Thank You that victory is found in Jesus alone. I confess the areas where I fall short—my words, my thoughts, my reactions, and the hidden parts of my heart. Cover me with Your truth, righteousness, peace, faith, salvation, and the power of Your Word. Teach me to rely on Your strength and not my own. Help me to walk each day in the victory that Christ has won for me. Shape my mind, guard my heart, and guide my steps. Make me more like Jesus today.
 
