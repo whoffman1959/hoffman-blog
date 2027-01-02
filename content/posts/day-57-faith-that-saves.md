@@ -27,7 +27,7 @@ One of those men looked toward Jesus—really looked—and saw innocence where h
 
 “Jesus, remember me…”
 
-He didn’t ask for rescue. He didn’t bargain. He simply believed that Jesus had a kingdom… and that Jesus had room for him in it. And the Savior—beaten, bleeding, and moments from death—answered him with a promise that has comforted generations:
+He didn’t ask for rescue. He didn’t bargain. He simply believed that Jesus had a kingdom and that Jesus had room for him in it. And the Savior—beaten, bleeding, and moments from death—answered him with a promise that has comforted generations:
 
 “Today you will be with Me in paradise.”
 
